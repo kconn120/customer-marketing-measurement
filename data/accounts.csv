@@ -1,0 +1,241 @@
+account_id,segment,industry,renewal_quarter,arr,webinars_attended,community_minutes_90d,certified_admin,advocate,survey_score,renewed,renewal_term_months
+R001,small,logistics,2026-Q3,12000,2,88,yes,yes,10,yes,24
+R002,mid-market,education,2025-Q3,60000,1,0,no,yes,,yes,12
+R003,small,logistics,2026-Q4,6000,1,19,no,no,7,no,0
+R004,mid-market,financial services,2026-Q1,40000,0,15,yes,no,10,yes,12
+R005,small,education,2026-Q3,9000,1,31,yes,no,10,no,0
+R006,enterprise,healthcare,2026-Q4,220000,2,0,yes,no,10,yes,24
+R007,enterprise,education,2026-Q4,220000,0,28,yes,no,,yes,12
+R008,small,education,2026-Q2,6000,1,0,no,no,8,no,0
+R009,small,financial services,2025-Q4,9000,0,47,no,no,9,no,0
+R010,mid-market,financial services,2026-Q2,25000,1,0,no,no,,no,0
+R011,small,technology,2026-Q2,6000,3,0,no,no,3,no,0
+R012,mid-market,logistics,2025-Q3,60000,4,9,no,yes,,yes,24
+R013,mid-market,logistics,2026-Q3,40000,0,62,no,no,6,yes,12
+R014,mid-market,nonprofit,2025-Q4,60000,6,28,yes,no,9,yes,24
+R015,small,education,2025-Q3,6000,1,0,no,yes,,no,0
+R016,enterprise,financial services,2025-Q3,140000,2,0,no,yes,8,yes,24
+R017,enterprise,nonprofit,2026-Q4,220000,2,0,yes,no,7,yes,12
+R018,small,nonprofit,2026-Q2,12000,1,114,yes,no,,yes,12
+R019,mid-market,education,2026-Q1,40000,0,11,no,no,3,yes,12
+R020,mid-market,logistics,2026-Q2,40000,4,9,yes,no,7,yes,24
+R021,small,education,2026-Q4,9000,3,0,no,no,4,yes,24
+R022,small,financial services,2026-Q3,12000,3,0,no,no,6,no,0
+R023,mid-market,technology,2026-Q3,25000,2,56,no,no,4,yes,12
+R024,small,nonprofit,2026-Q4,12000,0,0,no,no,6,no,0
+R025,small,financial services,2026-Q2,6000,1,2,no,yes,5,yes,12
+R026,small,technology,2026-Q4,12000,0,4,no,no,6,yes,12
+R027,mid-market,technology,2026-Q1,40000,6,10,no,no,,yes,12
+R028,small,healthcare,2026-Q1,9000,3,56,no,yes,6,yes,12
+R029,small,healthcare,2025-Q4,12000,4,18,no,no,,yes,24
+R030,small,education,2026-Q4,6000,2,0,yes,no,6,yes,24
+R031,mid-market,nonprofit,2025-Q3,25000,0,56,no,no,5,no,0
+R032,small,logistics,2026-Q1,9000,1,17,no,no,3,yes,12
+R033,mid-market,logistics,2025-Q4,60000,3,48,yes,no,8,yes,24
+R034,enterprise,financial services,2026-Q2,220000,1,0,no,no,5,yes,24
+R035,small,healthcare,2026-Q1,12000,3,0,no,yes,3,yes,24
+R036,mid-market,healthcare,2026-Q3,25000,3,3,no,no,3,yes,24
+R037,enterprise,logistics,2025-Q3,90000,3,2,yes,no,9,yes,12
+R038,small,logistics,2026-Q1,9000,1,16,no,no,4,yes,24
+R039,small,financial services,2026-Q3,6000,1,0,no,no,8,no,0
+R040,mid-market,healthcare,2026-Q1,40000,0,7,yes,yes,,no,0
+R041,small,technology,2025-Q3,9000,0,6,no,no,,yes,12
+R042,small,healthcare,2026-Q2,9000,1,12,no,no,10,yes,24
+R043,small,education,2025-Q4,12000,2,25,no,no,8,yes,24
+R044,enterprise,nonprofit,2026-Q2,140000,3,80,no,yes,8,yes,12
+R045,small,logistics,2025-Q3,9000,0,90,no,no,5,yes,12
+R046,small,education,2026-Q4,12000,1,0,no,no,6,yes,12
+R047,enterprise,logistics,2026-Q4,140000,2,10,yes,no,7,yes,24
+R048,small,nonprofit,2026-Q4,6000,2,80,no,no,8,yes,24
+R049,mid-market,technology,2025-Q4,60000,6,68,no,no,10,yes,24
+R050,mid-market,education,2026-Q4,60000,6,161,no,yes,3,yes,24
+R051,mid-market,education,2026-Q4,60000,2,14,no,yes,9,no,0
+R052,small,nonprofit,2025-Q3,9000,1,13,no,no,,no,0
+R053,enterprise,education,2025-Q3,220000,0,0,yes,no,7,yes,12
+R054,mid-market,logistics,2026-Q3,40000,2,0,no,no,8,yes,12
+R055,small,logistics,2026-Q3,9000,2,3,no,no,5,no,0
+R056,mid-market,logistics,2025-Q4,40000,6,0,yes,yes,7,yes,24
+R057,mid-market,nonprofit,2025-Q4,60000,3,51,no,no,7,yes,12
+R058,mid-market,healthcare,2026-Q1,40000,6,0,yes,no,10,yes,12
+R059,enterprise,technology,2025-Q4,140000,0,34,yes,no,3,yes,12
+R060,mid-market,education,2025-Q4,40000,1,1,yes,no,9,yes,12
+R061,small,logistics,2025-Q4,6000,2,2,no,no,5,yes,24
+R062,small,education,2026-Q4,9000,1,0,no,yes,8,yes,24
+R063,small,nonprofit,2026-Q4,6000,1,16,no,no,9,yes,24
+R064,small,education,2025-Q3,12000,0,0,no,yes,3,yes,12
+R065,enterprise,education,2026-Q1,140000,2,0,no,no,6,yes,12
+R066,small,technology,2026-Q3,6000,0,0,no,no,8,no,0
+R067,enterprise,logistics,2025-Q3,140000,2,13,no,no,6,yes,12
+R068,small,logistics,2026-Q2,12000,0,33,no,yes,10,no,0
+R069,small,healthcare,2026-Q3,12000,4,4,yes,no,5,yes,24
+R070,small,education,2026-Q4,6000,6,0,no,yes,8,yes,12
+R071,small,healthcare,2026-Q3,9000,2,0,no,no,10,yes,24
+R072,mid-market,logistics,2026-Q1,40000,1,130,no,yes,8,yes,24
+R073,mid-market,nonprofit,2026-Q3,25000,4,19,no,yes,9,yes,24
+R074,mid-market,nonprofit,2025-Q3,40000,1,0,no,no,7,yes,24
+R075,mid-market,technology,2026-Q3,25000,0,21,yes,no,,yes,12
+R076,enterprise,nonprofit,2026-Q4,220000,2,144,no,no,9,yes,24
+R077,enterprise,financial services,2025-Q3,220000,0,47,yes,yes,10,yes,12
+R078,mid-market,education,2025-Q3,25000,0,39,yes,no,9,yes,12
+R079,small,financial services,2026-Q2,9000,1,26,no,yes,3,yes,12
+R080,enterprise,nonprofit,2026-Q2,220000,2,0,yes,no,10,no,0
+R081,small,education,2026-Q4,9000,3,35,yes,no,,no,0
+R082,mid-market,education,2025-Q4,40000,1,0,yes,no,,yes,24
+R083,mid-market,financial services,2026-Q4,25000,2,0,yes,no,,no,0
+R084,mid-market,education,2025-Q3,25000,2,28,no,no,9,no,0
+R085,small,education,2026-Q4,12000,2,23,no,no,5,no,0
+R086,small,education,2026-Q2,12000,2,80,no,yes,7,no,0
+R087,enterprise,nonprofit,2025-Q4,220000,0,43,yes,no,3,yes,12
+R088,small,education,2025-Q4,12000,6,0,no,no,6,yes,24
+R089,small,education,2025-Q4,6000,2,35,no,no,7,yes,24
+R090,mid-market,technology,2026-Q2,60000,0,9,yes,no,10,yes,12
+R091,small,logistics,2026-Q3,9000,1,40,no,no,7,yes,12
+R092,enterprise,education,2026-Q2,220000,4,19,no,no,9,yes,12
+R093,enterprise,healthcare,2025-Q3,90000,1,0,yes,no,6,no,0
+R094,small,healthcare,2025-Q3,6000,1,269,no,no,6,yes,24
+R095,small,healthcare,2025-Q3,9000,1,32,no,yes,4,yes,12
+R096,mid-market,financial services,2026-Q3,25000,1,46,no,yes,9,no,0
+R097,small,education,2025-Q4,6000,1,28,no,yes,9,no,0
+R098,small,healthcare,2026-Q2,6000,1,0,yes,no,8,yes,12
+R099,small,healthcare,2025-Q4,12000,0,0,no,no,6,no,0
+R100,mid-market,education,2026-Q4,25000,1,0,no,yes,4,yes,12
+R101,mid-market,financial services,2025-Q3,60000,2,87,no,no,10,yes,12
+R102,mid-market,logistics,2026-Q1,40000,2,60,no,yes,10,yes,24
+R103,small,healthcare,2026-Q4,9000,4,112,no,yes,6,yes,12
+R104,small,education,2026-Q3,9000,1,21,yes,no,7,no,0
+R105,mid-market,healthcare,2026-Q1,40000,1,0,no,no,5,no,0
+R106,small,financial services,2026-Q2,9000,2,0,no,no,,yes,12
+R107,enterprise,logistics,2026-Q3,140000,6,10,yes,yes,,yes,12
+R108,small,healthcare,2025-Q3,6000,2,43,no,yes,7,yes,12
+R109,enterprise,financial services,2026-Q2,140000,4,0,yes,no,9,yes,12
+R110,mid-market,healthcare,2025-Q3,40000,4,120,no,yes,9,yes,24
+R111,enterprise,financial services,2026-Q4,140000,1,45,yes,yes,,yes,24
+R112,mid-market,financial services,2026-Q2,25000,0,64,no,yes,,yes,24
+R113,enterprise,healthcare,2026-Q3,90000,0,4,no,no,5,yes,12
+R114,mid-market,financial services,2026-Q3,60000,1,68,yes,yes,9,yes,24
+R115,small,logistics,2025-Q3,12000,0,0,no,no,10,yes,12
+R116,small,technology,2025-Q3,6000,6,0,no,no,5,yes,12
+R117,small,technology,2025-Q3,6000,0,0,no,no,5,yes,12
+R118,small,healthcare,2026-Q4,9000,1,0,no,no,,yes,12
+R119,small,logistics,2026-Q4,9000,1,23,no,no,4,yes,12
+R120,enterprise,logistics,2026-Q4,220000,1,44,yes,no,9,no,0
+R121,small,healthcare,2026-Q4,12000,1,0,yes,no,,yes,12
+R122,small,financial services,2025-Q3,6000,0,0,no,no,6,no,0
+R123,small,financial services,2025-Q4,9000,2,10,no,yes,,yes,12
+R124,enterprise,logistics,2026-Q2,90000,6,9,no,yes,7,yes,12
+R125,small,technology,2025-Q4,12000,1,10,no,no,8,yes,12
+R126,enterprise,nonprofit,2026-Q4,90000,3,0,yes,no,5,yes,12
+R127,enterprise,financial services,2026-Q2,140000,2,27,no,no,5,yes,12
+R128,mid-market,healthcare,2026-Q4,25000,0,33,no,no,,yes,12
+R129,mid-market,healthcare,2026-Q4,40000,0,0,no,no,4,yes,12
+R130,enterprise,financial services,2026-Q2,90000,2,29,yes,no,,yes,24
+R131,small,healthcare,2026-Q4,6000,6,23,no,yes,9,yes,24
+R132,mid-market,logistics,2025-Q4,40000,2,30,no,no,,yes,24
+R133,small,technology,2025-Q3,9000,0,1,yes,no,9,yes,12
+R134,enterprise,logistics,2025-Q4,90000,1,4,yes,no,,yes,24
+R135,small,education,2026-Q2,6000,1,0,yes,yes,4,yes,12
+R136,small,technology,2025-Q3,6000,1,0,no,yes,3,yes,24
+R137,mid-market,nonprofit,2026-Q3,60000,4,0,yes,no,3,yes,12
+R138,small,logistics,2025-Q3,6000,4,30,no,no,,yes,24
+R139,enterprise,financial services,2026-Q1,140000,4,5,yes,no,,yes,24
+R140,mid-market,logistics,2025-Q4,40000,1,155,yes,no,7,yes,12
+R141,mid-market,technology,2026-Q2,40000,0,4,yes,no,3,yes,24
+R142,enterprise,technology,2025-Q4,220000,2,1,no,no,3,yes,12
+R143,mid-market,technology,2025-Q3,60000,0,61,yes,yes,4,no,0
+R144,mid-market,logistics,2026-Q4,60000,2,21,no,no,9,no,0
+R145,small,financial services,2025-Q4,9000,0,27,no,no,4,yes,12
+R146,mid-market,healthcare,2026-Q4,60000,4,131,no,no,3,yes,24
+R147,small,healthcare,2025-Q4,6000,3,44,no,yes,6,yes,24
+R148,small,education,2026-Q1,9000,1,0,no,no,6,yes,24
+R149,enterprise,healthcare,2026-Q2,90000,4,10,no,yes,,yes,12
+R150,enterprise,nonprofit,2026-Q1,90000,3,0,no,no,8,yes,12
+R151,small,healthcare,2025-Q3,9000,1,36,yes,no,7,no,0
+R152,small,financial services,2025-Q4,6000,0,9,no,yes,3,yes,24
+R153,small,financial services,2025-Q3,12000,3,34,yes,no,,yes,12
+R154,small,financial services,2025-Q4,12000,2,0,no,no,,no,0
+R155,small,logistics,2026-Q2,9000,3,127,no,no,7,yes,12
+R156,small,financial services,2026-Q4,6000,0,16,no,no,9,no,0
+R157,small,education,2026-Q1,9000,3,80,yes,no,10,yes,12
+R158,mid-market,technology,2025-Q3,60000,1,14,no,no,,yes,24
+R159,small,nonprofit,2025-Q4,6000,0,20,no,no,,yes,24
+R160,mid-market,logistics,2026-Q2,40000,6,0,no,yes,8,yes,24
+R161,small,nonprofit,2025-Q4,9000,1,73,yes,no,3,yes,24
+R162,small,logistics,2025-Q3,9000,2,18,no,no,6,yes,12
+R163,mid-market,healthcare,2026-Q3,60000,0,0,no,no,3,no,0
+R164,mid-market,logistics,2026-Q3,60000,1,12,no,no,8,yes,24
+R165,mid-market,healthcare,2025-Q3,60000,1,8,no,yes,,no,0
+R166,enterprise,education,2026-Q4,90000,1,201,yes,no,8,yes,24
+R167,small,nonprofit,2025-Q3,9000,0,28,no,no,7,yes,24
+R168,mid-market,financial services,2026-Q1,40000,4,7,yes,no,4,yes,12
+R169,mid-market,logistics,2025-Q3,25000,2,0,no,no,3,yes,12
+R170,small,education,2025-Q3,6000,0,0,no,no,10,yes,12
+R171,mid-market,technology,2025-Q4,60000,6,94,yes,no,,yes,24
+R172,mid-market,education,2026-Q3,60000,2,8,no,yes,7,no,0
+R173,small,healthcare,2026-Q4,9000,0,0,no,no,7,no,0
+R174,enterprise,logistics,2026-Q2,140000,0,87,yes,no,5,yes,12
+R175,enterprise,financial services,2026-Q3,90000,2,64,yes,no,5,yes,24
+R176,enterprise,healthcare,2026-Q3,220000,0,0,yes,no,7,yes,12
+R177,enterprise,healthcare,2025-Q3,90000,4,105,no,no,10,yes,12
+R178,small,financial services,2026-Q2,6000,3,0,no,no,5,no,0
+R179,small,healthcare,2025-Q3,12000,6,0,no,no,10,yes,24
+R180,small,healthcare,2026-Q3,12000,0,0,yes,no,3,no,0
+R181,mid-market,financial services,2025-Q4,25000,4,0,yes,no,4,no,0
+R182,small,financial services,2025-Q4,9000,0,46,no,no,,yes,12
+R183,small,financial services,2026-Q1,12000,0,0,yes,no,10,yes,12
+R184,enterprise,education,2025-Q3,220000,4,0,no,no,3,yes,24
+R185,enterprise,education,2026-Q3,220000,1,1,yes,yes,6,yes,24
+R186,small,healthcare,2026-Q1,6000,1,43,no,no,4,yes,12
+R187,mid-market,logistics,2025-Q3,60000,1,26,yes,no,9,yes,12
+R188,small,nonprofit,2026-Q4,12000,3,0,no,no,,no,0
+R189,small,logistics,2026-Q4,9000,6,0,no,yes,4,yes,24
+R190,enterprise,education,2026-Q3,90000,3,0,yes,yes,8,yes,24
+R191,enterprise,healthcare,2025-Q4,220000,0,0,no,no,,yes,24
+R192,enterprise,education,2026-Q3,220000,2,186,no,yes,3,yes,12
+R193,small,technology,2025-Q3,9000,0,32,no,no,10,yes,12
+R194,mid-market,financial services,2026-Q1,60000,2,0,yes,no,7,yes,12
+R195,mid-market,technology,2026-Q2,60000,4,0,no,no,7,yes,12
+R196,small,education,2026-Q2,9000,0,0,no,no,9,no,0
+R197,mid-market,nonprofit,2026-Q3,25000,6,14,no,yes,,yes,24
+R198,small,financial services,2026-Q4,9000,1,16,yes,no,8,yes,12
+R199,small,technology,2026-Q4,12000,2,168,no,no,10,yes,12
+R200,small,financial services,2025-Q4,9000,1,0,no,no,,no,0
+R201,enterprise,technology,2026-Q1,140000,0,31,yes,no,7,yes,12
+R202,small,logistics,2026-Q2,9000,6,11,no,no,6,yes,12
+R203,small,logistics,2026-Q2,9000,0,13,no,yes,4,no,0
+R204,small,nonprofit,2025-Q4,9000,0,0,no,no,,no,0
+R205,mid-market,education,2026-Q1,40000,4,64,no,yes,5,yes,12
+R206,small,technology,2025-Q4,6000,3,0,no,yes,8,yes,24
+R207,enterprise,logistics,2026-Q1,220000,3,22,no,yes,7,yes,12
+R208,small,nonprofit,2026-Q3,9000,4,0,no,yes,,yes,12
+R209,small,technology,2025-Q3,9000,2,17,yes,no,9,yes,24
+R210,small,logistics,2026-Q3,6000,4,20,no,no,3,yes,24
+R211,small,nonprofit,2026-Q3,9000,3,56,no,no,9,yes,24
+R212,small,nonprofit,2026-Q2,9000,3,74,no,yes,7,yes,12
+R213,small,logistics,2026-Q3,9000,4,81,no,yes,5,yes,24
+R214,enterprise,logistics,2026-Q3,90000,3,0,no,yes,10,no,0
+R215,small,education,2026-Q1,6000,3,23,no,no,8,yes,12
+R216,enterprise,technology,2026-Q3,90000,1,30,no,yes,,no,0
+R217,mid-market,financial services,2026-Q2,40000,4,5,yes,no,9,yes,12
+R218,mid-market,nonprofit,2026-Q2,40000,1,0,no,yes,,yes,12
+R219,small,healthcare,2026-Q1,6000,1,0,no,no,4,yes,12
+R220,small,nonprofit,2025-Q4,9000,0,0,no,no,5,no,0
+R221,enterprise,financial services,2026-Q4,90000,0,101,yes,no,8,yes,12
+R222,enterprise,nonprofit,2026-Q3,90000,0,111,yes,no,6,yes,12
+R223,enterprise,healthcare,2026-Q2,140000,2,0,no,no,,yes,24
+R224,small,financial services,2026-Q1,9000,6,0,yes,yes,7,yes,12
+R225,mid-market,education,2026-Q4,25000,6,25,no,no,,yes,12
+R226,small,logistics,2025-Q4,9000,0,22,no,no,7,yes,12
+R227,small,financial services,2026-Q4,6000,3,17,no,no,4,yes,24
+R228,small,healthcare,2025-Q3,12000,2,0,no,no,5,yes,24
+R229,enterprise,technology,2026-Q1,220000,0,34,no,no,,no,0
+R230,small,nonprofit,2026-Q4,12000,0,49,no,no,5,yes,12
+R231,small,financial services,2026-Q1,12000,0,0,no,no,8,no,0
+R232,small,healthcare,2025-Q3,6000,6,5,no,no,7,no,0
+R233,small,education,2026-Q3,9000,3,133,no,no,7,yes,24
+R234,small,logistics,2026-Q3,12000,1,0,no,yes,5,yes,12
+R235,small,education,2026-Q1,12000,6,40,no,no,8,yes,12
+R236,small,financial services,2026-Q4,12000,0,59,no,yes,8,yes,12
+R237,enterprise,healthcare,2026-Q1,90000,0,0,yes,no,10,yes,12
+R238,mid-market,education,2025-Q3,40000,4,0,no,yes,3,yes,24
+R239,small,financial services,2026-Q2,6000,0,0,no,no,10,no,0
+R240,mid-market,logistics,2026-Q4,60000,4,0,no,no,8,yes,24
